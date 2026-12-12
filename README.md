@@ -1,72 +1,103 @@
-## <img src="https://flagcdn.com/w40/br.png" width="40"> 🧩 Plugin ST-Custom Login para [GLPI](https://glpi-project.org/pt-br)
+[Português (Brasil)](README.md) | [Português (Portugal)](README.pt_PT.md) | [English](README.en.md) | [Español](README.es.md)
 
-### Esta versão é compatível com o GLPI 11: 📥 [Download](https://github.com/serviceticst/glpi-plugin-custom_login/releases/download/v2.0.0/customlogin.zip) 
-### Esta versão é compatível com o GLPI 10 e 09: 📥 [Download](https://github.com/serviceticst/glpi-plugin-custom_login/releases/download/v1.0.6/customlogin.zip)
-***
+# ST-Custom Login
 
-Esse projeto é a continuidade do plugin [Mod](https://github.com/stdonato/glpi-modifications), que foi descontinuado quando o GLPI 10 foi lançado. Para dar sequência ao excelente trabalho que o [Stevenes Donato](https://github.com/stdonato) prestou por anos à comunidade GLPI, decidimos seguir com as próximas versões e, agora, a versão 2.0.0 está totalmente compatível com o GLPI 11.
+![Version](https://img.shields.io/badge/version-3.0.0-blue)
+![GLPI](https://img.shields.io/badge/GLPI-10.0.10%2B%20%7C%2011.0.x%20%7C%2012.0.x-0069d9)
+![PHP](https://img.shields.io/badge/PHP-%3E%3D%208.3-777bb4)
+![License](https://img.shields.io/badge/license-GPL--2.0%20or%20later-green)
 
-Nesta versão, aprimoramos o plugin com a possibilidade de alterar as imagens internas, conforme exemplo na imagem abaixo:
+<img src="pics/service_tic_logo.png" alt="Service TIC Soluções Tecnológicas" width="180">
 
-<img width="1917" height="1000" alt="image" src="https://github.com/user-attachments/assets/0aea9574-a77f-40c5-8f60-3ffa003dd783" />
+O **ST-Custom Login**, desenvolvido pela **Service TIC Soluções Tecnológicas**, permite personalizar a tela de login e a identidade visual interna do GLPI, sem modificar arquivos do core.
 
+A versão **3.0.0** adiciona suporte à linha **GLPI 12.0.x**, mantém a compatibilidade declarada com GLPI 10 e 11 e disponibiliza a interface em quatro idiomas.
 
-📥 Passo a passo para baixar e instalar o ST-Custom Login
+## 🖥️ Resultado no GLPI 12
 
-1. Entre no diretório .../glpi/plugins e depois copie e cole o comando abaixo.
+### Tela de login personalizada
 
-```bash
-wget https://github.com/serviceticst/glpi-plugin-custom_login/releases/download/v2.0.0/customlogin.zip
-unzip customlogin.zip
-rm -f customlogin.zip
-```
-2. Ative o plugin no GLPI
+Aplique a identidade visual da sua empresa ao portal de atendimento, com plano de fundo, logotipo, textos, cores e posicionamento do painel de autenticação.
 
-Acesse o GLPI com um usuário administrador.
-Vá em ⚙️ Configurar → 🧩 Plugins.
-Localize o plugin ST-Custom Login.
-Clique em Ativar.
+![Tela de login personalizada no GLPI 12](docs/screenshots/login-glpi12.webp)
 
-### ⚙️ Novo menu de acesso ao plugin
+### Interface interna — menu expandido
 
-A partir de agora, todos os plugins desenvolvidos pela Service TIC estarão organizados dentro do novo menu ST-Módulos.
-Essa mudança facilita a navegação, padroniza a estrutura e deixa o acesso aos nossos recursos ainda mais intuitivo.
+Personalize o logotipo e o estilo do menu lateral, com cartões, destaques e submenus organizados.
 
-<img width="3839" height="2092" alt="image" src="https://github.com/user-attachments/assets/92284f01-1121-4201-b3f9-8dfa2b53c825" />
+![GLPI 12 com menu lateral expandido e tema Esmeralda](docs/screenshots/menu-expanded.webp)
 
-***
+### Interface interna — menu recolhido
 
-### <img src="https://flagcdn.com/w40/us.png" width="40"> 🧩 ST-Custom Login Plugin for [GLPI](https://glpi-project.org/)
+Utilize um logotipo específico para o menu recolhido, mantendo a identidade visual também no modo compacto.
 
-This project is a continuation of the [Mod](https://github.com/stdonato/glpi-modifications) plugin, which was discontinued when GLPI 10 was released. To carry on the excellent work that [Stevenes Donato](https://github.com/stdonato) provided for the GLPI community over the years, we decided to maintain the next versions and, now, version 2.0.0 is fully compatible with GLPI 11.
+![GLPI 12 com menu lateral recolhido](docs/screenshots/menu-collapsed.webp)
 
-In this version, we improved the plugin by adding the ability to change internal images, as shown in the example below:
+> Capturas ilustrativas da linha 3.0. Os dashboards são recursos nativos do GLPI; o plugin personaliza a aparência do login e do menu, não os indicadores.
 
-<img width="1917" height="1000" alt="image" src="https://github.com/user-attachments/assets/6982d55b-318c-479d-a199-9b9e0cc9ac02" />
+## ✨ Possibilidades de configuração
 
+### Aparência, menu lateral e textos
 
-📥 Step-by-step guide to download and install the ST-Custom Login
+- Ativação independente da personalização do login e da área interna, com uma chave geral.
+- Cor principal, escurecimento do fundo (0% a 80%), posição do painel (esquerda, centro ou direita) e largura máxima.
+- Título, subtítulo, texto de autenticação (exibir, ocultar ou personalizar) e rodapé.
+- Efeito visual opcional no menu lateral, com sete temas: Service TIC, Oceano, Esmeralda, Violeta, Ciano, Rubi e Grafite.
+- Centralização automática do painel de login em dispositivos móveis.
 
-1. Navigate to the directory .../glpi/plugins and then copy and paste the commands below:
+![Configuração de aparência, efeito lateral e textos](docs/screenshots/configuration-appearance.webp)
 
-```bash
-wget https://github.com/serviceticst/glpi-plugin-custom_login/releases/download/v2.0.0/customlogin.zip
-unzip customlogin.zip
-rm -f customlogin.zip
-```
-2. Activate the plugin in GLPI
+### Imagens, logotipos e favicon
 
-Access GLPI with an administrator account.
-Go to ⚙️ Setup → 🧩 Plugins.
-Find the ST-Custom Login plugin.
-Click Activate.
+- Plano de fundo personalizado em 16:9, com pré-visualização, substituição e remoção.
+- Logotipos independentes para login, menu expandido e menu recolhido, com largura e altura configuráveis.
+- Favicon personalizado e opção de restaurar os padrões.
 
-### ⚙️ New access menu for the plugin
+![Configuração de plano de fundo, logotipos e favicon](docs/screenshots/configuration-images.webp)
 
-From now on, all plugins developed by Service TIC will be organized within the new ST-Modules menu.
-This change improves navigation, standardizes the structure, and makes access to our resources even more intuitive.
+| Recurso | Formatos | Limite |
+|---|---|---:|
+| Plano de fundo | PNG, JPEG, WEBP | 12 MiB |
+| Logotipos | PNG, JPEG, WEBP | 3 MiB cada |
+| Favicon | PNG, JPEG, WEBP, ICO | 1 MiB |
 
-<img width="3839" height="2092" alt="image" src="https://github.com/user-attachments/assets/92284f01-1121-4201-b3f9-8dfa2b53c825" /> 
+**Plano de fundo:** 1920 × 1080 (Full HD), 2560 × 1440 (QHD/2K) ou 3840 × 2160 (4K). Recomendamos WEBP ou JPEG em Full HD para melhor desempenho. Logotipos: até 4000 × 4000; favicon: até 1024 × 1024.
+
+## ✅ Compatibilidade e requisitos
+
+| Componente | Versão / requisito |
+|---|---|
+| GLPI 10 | 10.0.10 e posteriores da linha 10.0.x |
+| GLPI 11 | 11.0.x |
+| **GLPI 12** | **12.0.x** |
+| PHP | 8.3 ou superior, respeitando os requisitos do GLPI |
+| Extensão PHP | `fileinfo` |
+| Idiomas | Português BR, Português PT, Inglês e Espanhol |
+
+A versão 3.0.0 foi validada em uma instalação isolada do GLPI 12.0.2, conforme o relatório técnico. A compatibilidade com as demais versões é declarada, não uma garantia de testes completos em todas as combinações. GLPI 12.1.0 e posteriores estão fora da faixa suportada.
+
+## 📦 Instalação e atualização
+
+1. Baixe `stcustomlogin-3.0.0.zip` nas [releases oficiais](https://github.com/serviceticst/glpi-plugin-custom_login/releases).
+2. Extraia a pasta `customlogin` no diretório de plugins do GLPI. O arquivo `setup.php` deve ficar diretamente dentro de `customlogin/`.
+3. Acesse **Configurar > Plug-ins**, instale e ative o ST-Custom Login.
+4. Abra as configurações do plugin, personalize a interface e salve.
+
+**Ao atualizar:** faça backup do banco, da pasta do plugin e de `GLPI_PLUGIN_DOC_DIR/customlogin`. Desative o plugin, substitua a pasta antiga pela nova, atualize se solicitado e reative. Não desinstale o plugin para atualizar, pois a desinstalação remove configurações e imagens.
+
+## 🔐 Segurança
+
+O plugin utiliza permissões nativas do GLPI, proteção de requisições conforme a versão, validação de imagens e armazenamento privado. Não modifica o core, as permissões de acesso nem os fluxos de autenticação do GLPI. Não requer serviços externos para funcionar.
+
+## 🎥 Tutorial e suporte
+
+- [Assista ao tutorial do ST-Custom Login no YouTube](https://youtu.be/jWSGLCmjV6Q) (referência de uso).
+- [Histórico de versões (CHANGELOG)](CHANGELOG.md).
+- [Reportar problemas ou sugerir melhorias](https://github.com/serviceticst/glpi-plugin-custom_login/issues).
+
+**Licença:** [GPL-2.0-or-later](LICENSE). Créditos históricos: Original Mod plugin contributors.
+
+Se o plugin foi útil, deixe uma ⭐ no repositório e compartilhe com a comunidade GLPI.
 
 ***
 
@@ -81,8 +112,4 @@ This change improves navigation, standardizes the structure, and makes access to
 - [![YouTube](https://img.icons8.com/ios-filled/16/ffffff/youtube-squared.png)](https://youtube.com/c/serviceticst) **YouTube**: [@serviceticst](https://youtube.com/c/serviceticst)
 - [![WhatsApp](https://img.icons8.com/ios-filled/16/ffffff/whatsapp.png)](https://whatsapp.com/channel/0029VaAkV3P59PwXAiDepu3N) **WhatsApp Channel**: [Clique aqui](https://whatsapp.com/channel/0029VaAkV3P59PwXAiDepu3N)
 
-[![image](https://github.com/user-attachments/assets/17192a13-f0b6-4531-add0-99c7f46c24b0)](https://servicetic.com.br/links/)
-
-
-
-
+[![Service TIC — contatos e redes sociais](https://github.com/user-attachments/assets/17192a13-f0b6-4531-add0-99c7f46c24b0)](https://servicetic.com.br/links/)
